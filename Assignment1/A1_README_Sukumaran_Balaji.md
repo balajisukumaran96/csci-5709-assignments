@@ -27,6 +27,10 @@ Netlify is used for hosting of the React app.
 - [Npm](https://www.npmjs.com/) - Dependency Management
   - npm is the Node Package Manager used for managing dependencies in the project. It allows you to install, share, and distribute code packages and manage project dependencies effortlessly.
 
+## Note
+
+- The prototype is supposed to show ONLY the view and navigation of event details task of the system hence all the buttons except the event buttons and "<", ">" remains inactive.
+
 ## Sources Used
 
 ### /components/Navbar.js
