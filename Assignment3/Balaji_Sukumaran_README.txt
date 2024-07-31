@@ -59,6 +59,15 @@ We deployed this website using netlify. We followed the instructions given in th
 - [Material UI](https://mui.com/) - Material UI was used as the UI library
 - [Axios](https://axios-http.com/) - Axios was used for making API calls
 
+## Folder Structure
+
+- [components] - Contains all the reusable components of the application
+- [assets] - Contains all the images used in the application
+- [context] - Contains all the context APIs used in the application
+- [pages] - Contains all the pages of the application
+- [router] - Contains the application's route
+- [services]- Contains any services used in the application
+
 ## List of Files Created
 
 ### Frontend
